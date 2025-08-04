@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Threads Comment Scraper",
+    "version": "1.0",
+    "description": "Save comments from Threads to txt file",
+    "permissions": ["scripting", "activeTab"],
+    "action": {
+      "default_icon": "icon.png"
+    },
+    "background": {
+      "service_worker": "background.js"
+    },
+    "host_permissions": ["<all_urls>"]
+  }
+  
